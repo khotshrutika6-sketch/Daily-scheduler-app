@@ -1,3 +1,4 @@
+/// <reference types="vite/client" />
 import { initializeApp } from 'firebase/app';
 import { getAuth } from 'firebase/auth';
 
@@ -10,13 +11,13 @@ import { getAuth } from 'firebase/auth';
 // 4. Copy the firebaseConfig object
 
 const firebaseConfig = {
-  apiKey: "AIzaSyDRxTp13SQYcgvxvGR0bbNzsUcvSiMHKk0",
-  authDomain: "scedule-2000d.firebaseapp.com",
-  projectId: "scedule-2000d",
-  storageBucket: "scedule-2000d.firebasestorage.app",
-  messagingSenderId: "269861003965",
-  appId: "1:269861003965:web:b8552da7dc20fc90e44dd4",
-  measurementId: "G-YCF3T9Y20F"
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_FIREBASE_APP_ID,
+  measurementId: import.meta.env.VITE_FIREBASE_MEASUREMENT_ID
 };
 
 // Check if Firebase is configured
